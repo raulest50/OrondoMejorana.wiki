@@ -7,7 +7,8 @@ Netbeans
 
 Scene Builder
 
-MongoDB
+MongoDB:
+Descargar el .msi installer y ejecutarlo normalmente. Escoger que mondodb inicie como un servicio automaticamente cada que se inicia windows.
 
 Zadig
 
