@@ -4,9 +4,38 @@
 
 ## Java 17
 
+Se recomienda instalar el openJDK 17
+
+se copia la carpeta descomprimida a Archivos de programa/ Java.
+En variables de entorno, en el path se agrega la ruta hasta el bin y el JAVA_HOME el la ruta antes del bin.
+
+usar la ultima de java 17.
+
 ## Netbeans
 
+Una vez se establece el path a una version valida del jdk de java, el .msi installer de netbeans, que se puede descargar de la pagina oficial, se deja instalar sin problemas.
+
 ## Scene Builder
+install Scene Builder from Gluon Mobile
+https://gluonhq.com/products/scene-builder/
+
+![SceneBuilder setup](/readme_images/SceneBuilder_libs.png?raw=true "Scene Builder SetUp")
+
+Se deben instalar las librerias:
+    'org.kordamp.ikonli:ikonli-core:11.3.4'
+    'org.kordamp.ikonli:ikonli-javafx:11.3.4'
+    'org.kordamp.ikonli:ikonli-fontawesome5-pack:11.3.4'
+    'org.kordamp.ikonli:ikonli-metrizeicons-pack:11.3.4'
+    'org.kordamp.ikonli:ikonli-entypo-pack:11.3.4'
+    'org.kordamp.ikonli:ikonli-openiconic-pack:11.5.0'
+
+si no aparecen como busqueda automatica entonces se agregan manualmente.
+para que scene builder pueda abrir los FXML del proyecto.
+
+imagen ilustrativa:
+
+<img src="https://github.com/raulest50/WikiResources/blob/main/SceneBuilder_libs.png" width="800" height="400" />
+
 
 ## MongoDB
 Descargar el .msi installer y ejecutarlo normalmente. Escoger que mondodb inicie como un servicio automaticamente cada que se inicia windows.
