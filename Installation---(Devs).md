@@ -16,7 +16,7 @@ En ProgramFiles en la carpeta de MongoDB en bin se busca mongod.cfg y se agrega:
 
 ```
 replication:
-replSetName: rs0
+  replSetName: rs0
 ```
 
 se reinicia el servicio y luego se entra a la shell de mongo y se hace :
