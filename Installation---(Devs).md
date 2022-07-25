@@ -14,8 +14,10 @@ Una vez instalado como un servicio de windows el programa ya puede codificar y b
 Orondo para registrar ventas hace uso de Transactions. MongoDB requiere que inicie como un replica set para poder hacer uso de transactions.
 En ProgramFiles en la carpeta de MongoDB en bin se busca mongod.cfg y se agrega:
 
-`replication:
- replSetName: rs0`
+`
+replication:
+replSetName: rs0
+`
 
 se reinicia el servicio y luego se entra a la shell de mongo y se hace :
 `rs.initiate()`
