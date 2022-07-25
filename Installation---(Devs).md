@@ -1,13 +1,14 @@
-## On Windows
+# Installation On Windows
 
-###Installation:
-**Java 17 **
 
-**Netbeans**
 
-**Scene Builder**
+## Java 17
 
-**MongoDB:**
+## Netbeans
+
+## Scene Builder
+
+## MongoDB
 Descargar el .msi installer y ejecutarlo normalmente. Escoger que mondodb inicie como un servicio automaticamente cada que se inicia windows.
 Una vez instalado como un servicio de windows el programa ya puede codificar y buscar productos.
 
@@ -25,7 +26,9 @@ se reinicia el servicio y luego se entra a la shell de mongo y se hace :
 
 debe responder con ok=1
 
+Si no se agrega replica set sale este error al tratar de registrar un venta con orondo: 
+Error: This MongoDB deployment does not support retryable writes. Please add retryWrites=false to your connection string.
 
-Zadig
+una vez hecho lo anterior ya mongo inicia automaticamente como servicio con replica set y no es encesario hacer nada mas.
 
-## On Ubuntu 20.04
+# Installation On Ubuntu 20.04
